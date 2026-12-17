@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pulseback"
+  short_description: "Wake the originating Codex thread on a timer or Windows event"
+  default_prompt: "Use $pulseback to set up and verify a local trigger for this Codex thread."

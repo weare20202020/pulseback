@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 254" width="1120" height="254" role="img" aria-label="Pulseback — Time and event triggers for Codex">
+<defs>
+ <linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#0b1429"/><stop offset="1" stop-color="#103942"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#99f6e4" opacity=".16"/></pattern>
+</defs>
+<rect width="1120" height="254" rx="22" fill="url(#bg)"/>
+<rect x="568" width="552" height="254" rx="22" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="54" y="56" fill="#72ead6" font-size="14" font-weight="700" letter-spacing="4">CODEX SKILL   /   WINDOWS</text>
+<text x="49" y="145" fill="#f8fafc" font-size="82" font-weight="700" letter-spacing="-4">Pulseback</text>
+<text x="54" y="200" fill="#c0d8e5" font-size="24">Time and event triggers for Codex</text>
+</g>
+<g fill="none" stroke="#71efd3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="883" cy="127" r="95" opacity=".18" stroke-width="2"/>
+<circle cx="883" cy="127" r="75" opacity=".55" stroke-width="3" stroke-dasharray="1 12.09"/>
+<path d="M582 127h70l18-27 25 75 27-105 22 57h139V79m0 48 38 22" stroke-width="6"/>
+<path d="M981 127h88" stroke-width="3" stroke-dasharray="4 11"/>
+<circle cx="883" cy="127" r="9" fill="#fcce75" stroke="none"/>
+</g></svg>

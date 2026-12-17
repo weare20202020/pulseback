@@ -1,0 +1,9 @@
+[
+  {
+    "id": "quick-check",
+    "event": "timer",
+    "seconds": 10,
+    "delivery": "queue",
+    "task": "Reply with exactly: Pulseback reached the original thread."
+  }
+]

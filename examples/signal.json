@@ -1,0 +1,10 @@
+[
+  {
+    "id": "job-ready",
+    "event": "bit",
+    "path": "ready.bit",
+    "delivery": "queue",
+    "once": true,
+    "task": "Report that the job raised its ready signal."
+  }
+]

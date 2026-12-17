@@ -1,0 +1,9 @@
+[
+  {
+    "id": "wechat-attention",
+    "event": "wechat_taskbar",
+    "delivery": "queue",
+    "once": true,
+    "task": "Tell me that the WeChat taskbar icon showed an alert. Do not infer the sender or message content."
+  }
+]
